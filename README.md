@@ -5,6 +5,10 @@ MCP (Model Context Protocol) server for interacting with the Glitchtip API.
 Created for internal use mostly by Claude Code.
 License: GNU AGPLv3
 
+<a href="https://glama.ai/mcp/servers/@CleverMobi/glitchtip-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@CleverMobi/glitchtip-mcp/badge" alt="Glitchtip Server MCP server" />
+</a>
+
 ## Features
 
 Complete integration with Glitchtip error tracking platform, providing access to:
